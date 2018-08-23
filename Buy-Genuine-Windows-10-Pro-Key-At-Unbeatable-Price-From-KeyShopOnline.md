@@ -6,11 +6,11 @@ KeyShopOnline is the most reliable and trusted store to buy product activation k
 ### We Ensure Consumers Secure & Multiple Payment Methods!
 We accept multiple payment getaways to receive payment from the consumers. You can pay using PayPal, you do not need to have a PayPal account to buy your required key from our website! Once you successfully completed the online payment process; your Activation key will be immediately sent out to your email-id through a confidential email. Using the unique and secret code, mentioned in the mail sent to you, you can activate Windows 10 Home or any other versions on your PC/Laptop/Computer easily and instantly. 
 ### Why Choose Us?
-•	We are credible & customer-centric 
-•	Our activation keys are valid and authentic
-•	We ensure excellent customer service and value
-•	Our pricing is unbeatable
-•	We have high-quality branded products
-•	We guarantee instant delivery
-•	We provide full after-sale support
-•	Our online ordering process is extremely simple and quick
+* 	We are credible & customer-centric 
+* 	Our activation keys are valid and authentic
+* 	We ensure excellent customer service and value
+* 	Our pricing is unbeatable
+* 	We have high-quality branded products
+* 	We guarantee instant delivery
+* 	We provide full after-sale support
+* 	Our online ordering process is extremely simple and quick
